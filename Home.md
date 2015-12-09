@@ -7,3 +7,4 @@ Rough structure of what will be here (eventually. It's like the Restaurant at th
 - Overview of experiments
 - Documentation for individual scripts and experiments
   -Functionality, usage, output, plotting, extensibility, and what not
+- Thumbs of Rules. 
